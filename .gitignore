@@ -1,0 +1,22 @@
+# Dependencias
+/vendor/
+
+# Claves privadas
+/config/secreto.php
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Scripts privados
+/scripts/
+
+# Respaldos de base de datos
+*.sql
+
+# Archivos del sistema
+.DS_Store
+
+# Logs
+*.logs
